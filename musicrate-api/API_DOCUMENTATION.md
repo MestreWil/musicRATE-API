@@ -86,9 +86,9 @@ php artisan migrate
 ```env
 # Banco de Dados
 DB_CONNECTION=pgsql
-DB_HOST=musicrate_db
+DB_HOST=
 DB_PORT=5432
-DB_DATABASE=musicrate
+DB_DATABASE=
 DB_USERNAME=postgres
 DB_PASSWORD=your_password
 
@@ -98,8 +98,8 @@ REDIS_HOST=127.0.0.1
 REDIS_PORT=6379
 
 # Spotify API
-SPOTIFY_CLIENT_ID=dd3d3e20ba8940768e78ce4f39f48a23
-SPOTIFY_CLIENT_SECRET=bd2c266f20cd4274933b2ed31bfe94bc
+SPOTIFY_CLIENT_ID=
+SPOTIFY_CLIENT_SECRET=
 SPOTIFY_REDIRECT_URI=http://localhost/auth/callback
 SPOTIFY_SCOPES="user-read-private user-read-email"
 
